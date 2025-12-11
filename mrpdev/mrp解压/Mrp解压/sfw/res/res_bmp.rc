@@ -1,0 +1,58 @@
+#define RES_BITMAP_FILENAME_LEN 12
+
+//bitmap information struct
+typedef struct BITMAP_INFO_T{
+CHAR filename[RES_BITMAP_FILENAME_LEN];
+Uint16 width;
+Uint16 height;
+}BITMAP_INFO, *PBITMAP_INFO;
+
+static const BITMAP_INFO bmpInfo[RES_BITMAP_COUNT] =
+{
+
+#ifdef SCREEN_SIZE_240320
+
+{"ico1.bmp", 19,19},
+{"text.bmp", 16,16},
+{"archive.bmp", 16,16},
+{"audio.bmp", 16,16},
+{"image.bmp", 16,16},
+{"mrp.bmp", 16,16},
+{"logo1.bmp", 159,166},
+{"logo_sk.bmp", 128,64},
+{"file.bmp", 16,16},
+{"folder.bmp", 16,16},
+
+#endif //SCREEN_SIZE_240320
+
+#ifdef SCREEN_SIZE_176220
+
+{"ico1.bmp", 19,19},
+{"text.bmp", 16,16},
+{"archive.bmp", 16,16},
+{"audio.bmp", 16,16},
+{"image.bmp", 16,16},
+{"mrp.bmp", 16,16},
+{"logo1.bmp", 159,166},
+{"logo_sk.bmp", 128,64},
+{"file.bmp", 16,16},
+{"folder.bmp", 16,16},
+
+#endif //SCREEN_SIZE_176220
+
+#ifdef SCREEN_SIZE_240400
+
+{"ico1.bmp", 19,19},
+{"text.bmp", 16,16},
+{"archive.bmp", 16,16},
+{"audio.bmp", 16,16},
+{"image.bmp", 16,16},
+{"mrp.bmp", 16,16},
+{"logo1.bmp", 159,166},
+{"logo_sk.bmp", 128,64},
+{"file.bmp", 16,16},
+{"folder.bmp", 16,16},
+
+#endif //SCREEN_SIZE_240400
+
+};

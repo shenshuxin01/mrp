@@ -1,0 +1,6 @@
+1、请先阅读document目录下的《Mythroad－开发环境安装配置说明.doc》；
+2、sample目录下是例子，simulator目录下是WINXP+VC6.0环境的模拟器。
+3、请依次熟悉例子1、4、5、6、15、18、14。
+
+
+ 					By： 爱de舞步
